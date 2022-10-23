@@ -1,16 +1,16 @@
 # Credits and Acknowledgements
 ## Unity Assets
-Runia Dev - [Dialogue Editor](https://assetstore.unity.com/packages/tools/utilities/dialogue-editor-168329)
+- Runia Dev - [Dialogue Editor](https://assetstore.unity.com/packages/tools/utilities/dialogue-editor-168329)
 
 ## Art
-Anna Chernova - [Menu background](https://stock.adobe.com/contributor/205982942/pixelchoice?asset_id=472220009)
-u/dharma92 - [Nighttime background](https://www.reddit.com/r/oblivion/comments/b3tmvv/glory_of_cyrodil_oc_pixel_art/)
+- Anna Chernova - [Menu background](https://stock.adobe.com/contributor/205982942/pixelchoice?asset_id=472220009)
+- u/dharma92 - [Nighttime background](https://www.reddit.com/r/oblivion/comments/b3tmvv/glory_of_cyrodil_oc_pixel_art/)
 
 ## Music & SFX
-Zane Little Music - [Sunny Day](https://opengameart.org/content/sunny-day-day-6)
+- Zane Little Music - [Sunny Day](https://opengameart.org/content/sunny-day-day-6)
 
 ## Fonts
-Pixel Mush - [TripFive Pixel Font](https://assetstore.unity.com/packages/2d/fonts/pixel-font-tripfive-64734)
+- Pixel Mush - [TripFive Pixel Font](https://assetstore.unity.com/packages/2d/fonts/pixel-font-tripfive-64734)
 
 
 
