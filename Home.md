@@ -10,6 +10,8 @@
 - Zane Little Music - [Sunny Day](https://opengameart.org/content/sunny-day-day-6)
 
 ## Fonts
+- Tepid Monkey Fonts - [Charybdis](https://www.1001fonts.com/charybdis-font.html)
+- Tepid Monkey Fonts - [November](https://www.1001fonts.com/november-font.html)
 - Pixel Mush - [TripFive Pixel Font](https://assetstore.unity.com/packages/2d/fonts/pixel-font-tripfive-64734)
 
 
