@@ -20,3 +20,5 @@ Preparation for sprint 1 demo presentation
 Planning poker meeting, installed and set up unity project (OC) - Sep 18
 * ==Week 5==
 Practice in unity, no meeting, no obstacles
+* ==Week 6==
+More unity practice learning coding to affect GameObjects
