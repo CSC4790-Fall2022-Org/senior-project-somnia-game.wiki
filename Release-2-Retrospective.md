@@ -2,6 +2,7 @@
 - Love using Discord as a form of communication and live updates—let’s keep doing that (and be even more active on it) 
 - I like that our project is pretty modular—Last year, I feel everything in the UI was very coupled. It was great to be able to parallelize our tasks this year. 
 - Even though the general look is not polished, I think the game performs its essential functions well 
+- Each team member learned a lot about how to work in Unity and C#, which we had identified as a potential challenge.
 
 ## What could be improved?
 - Would like for us to share updates more in detail
