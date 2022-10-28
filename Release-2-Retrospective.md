@@ -8,3 +8,4 @@
 ## What could be improved?
 - Would like for us to share updates more in detail
   - Because we’re parallelizing our tasks more, there’s a lot of stuff each of us don’t know about the components/functions we’ve made, so it would be great if we could brief each other on that or write down documentation on them 
+- I think there is a little bit of an element of ownership for certain aspects of the code, and we should communicate better to ensure cross collaboration for different parts of the projects.
