@@ -1,8 +1,8 @@
 ## What went well?
-- Love using Discord as a form of communication and live updates—let’s keep doing that (and be even more active on it) (Lucy)
-- I like that our project is pretty modular—Last year, I feel everything in the UI was very coupled. It was great to be able to parallelize our tasks this year. (Lucy)
-- Even though the general look is not polished, I think the game performs its essential functions well (Lucy)
+- Love using Discord as a form of communication and live updates—let’s keep doing that (and be even more active on it) 
+- I like that our project is pretty modular—Last year, I feel everything in the UI was very coupled. It was great to be able to parallelize our tasks this year. 
+- Even though the general look is not polished, I think the game performs its essential functions well 
 
 ## What could be improved?
-- Would like for us to share updates more in detail (Lucy)
-  - Because we’re parallelizing our tasks more, there’s a lot of stuff each of us don’t know about the components/functions we’ve made, so it would be great if we could brief each other on that or write down documentation on them (Lucy)
+- Would like for us to share updates more in detail
+  - Because we’re parallelizing our tasks more, there’s a lot of stuff each of us don’t know about the components/functions we’ve made, so it would be great if we could brief each other on that or write down documentation on them 
