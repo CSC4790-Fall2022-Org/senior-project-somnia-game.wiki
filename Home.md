@@ -5,6 +5,7 @@
 ## Art
 - Anna Chernova - [Menu background](https://stock.adobe.com/contributor/205982942/pixelchoice?asset_id=472220009)
 - u/dharma92 - [Nighttime background](https://www.reddit.com/r/oblivion/comments/b3tmvv/glory_of_cyrodil_oc_pixel_art/)
+- Grahhhhh - [Checkmark](https://opengameart.org/content/animated-checkmark)
 
 ## Music & SFX
 - Zane Little Music - [Sunny Day](https://opengameart.org/content/sunny-day-day-6)
