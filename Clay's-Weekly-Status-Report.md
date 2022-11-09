@@ -21,9 +21,12 @@ Planning poker meeting, installed and set up unity project (OC) - Sep 18
 * ==Week 5==
 Practice in unity, no meeting, no obstacles
 * ==Week 6==
-More unity practice learning coding to affect GameObjects
+More unity practice learning coding to affect GameObjects with scripts
 * ==Week 7==
-Prep for release 2, 
+Prep for release 2
 * ==Week 8==
 Release 2 Retrospective
 * ==Week 9== 
+Work on night section with C# scripts that handle song information
+* ==Week 10==
+Same as last week
