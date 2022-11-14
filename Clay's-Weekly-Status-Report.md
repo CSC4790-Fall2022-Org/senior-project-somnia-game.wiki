@@ -2,10 +2,9 @@
 Team 5 Member Clay Davis Somnia Game
 # Week 1
 ##  Tasks + Information
-* project pitch done in Dobies's class, created github repository (In Class) - Aug 25 time spent
-
-* Obstacles faced: none
-
+* Project pitch done in Dobies's class, created github repository (In Class) - Aug 25 
+* Obstacles faced: Not physically together with team :(
+* Time spent: 1 hour 15 minutes
 # Week 2
 ##  Tasks + Information
 * Meeting with group to discuss game engine and review old user stories + modify them (OC) Sep 6 time spent
