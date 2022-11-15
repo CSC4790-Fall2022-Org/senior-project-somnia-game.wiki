@@ -19,13 +19,14 @@ Team 5 Member Clay Davis Somnia Game
 * Development environment setup and ready to use 
 * Time spent: 1 hour 15 minutes
 Meeting on Sep 12
-* Obstacles faced
+* Obstacles faced: none
 # Week 4
 ##  Tasks & Information
 * Moved sections to join class with rest of the group
 * Preparation for release 1 demo presentation
 * Planning poker meeting, installed and set up unity project (OC) - Sep 18
 * Time spent: 1 hour 15 minutes
+* No obstacles
 # Week 5
 ##  Tasks & Information
 * Practice in unity, no meeting, no obstacles
@@ -34,6 +35,8 @@ Meeting on Sep 12
 ##  Tasks & Information
 * More unity practice learning coding to affect GameObjects with scripts
 * Time spent: 1 hour 15 minutes
+* No obstacles
+* No obstacles
 # Week 7
 ##  Tasks & Information
 * Prep for release 2
