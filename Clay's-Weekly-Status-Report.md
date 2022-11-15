@@ -22,9 +22,9 @@ Meeting on Sep 12
 * Obstacles faced
 # Week 4
 ##  Tasks + Information
-Moved sections to join class with rest of the group
-Preparation for release 1 demo presentation
-Planning poker meeting, installed and set up unity project (OC) - Sep 18
+* Moved sections to join class with rest of the group
+* Preparation for release 1 demo presentation
+* Planning poker meeting, installed and set up unity project (OC) - Sep 18
 * Time spent: 1 hour 15 minutes
 # Week 5
 ##  Tasks + Information
