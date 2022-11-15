@@ -11,7 +11,7 @@ Team 5 Member Clay Davis Somnia Game
 * Obstacles faced no obstacles
 * Time spent: 1 hour 15 minutes
 # Week 3
-##  Tasks + Information
+##  Tasks & Information
 * Identification and work on Shallow Trench stories
 * Scope and feasibility considered and addressed
 * Risk identification and mitigation plans
