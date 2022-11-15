@@ -1,12 +1,12 @@
 **((Re-formatted to fit template))**
 Team 5 Member Clay Davis Somnia Game
 # Week 1
-##  Tasks + Information
+##  Tasks & Information
 * Project pitch done in Dobies's class, created github repository (In Class) - Aug 25 
 * Obstacles faced: Not physically together with team :(
 * Time spent: 1 hour 15 minutes
 # Week 2
-##  Tasks + Information
+##  Tasks & Information
 * Meeting with group to discuss game engine and review old user stories + modify them (OC) Sep 6 time spent
 * Obstacles faced no obstacles
 * Time spent: 1 hour 15 minutes
@@ -21,36 +21,36 @@ Team 5 Member Clay Davis Somnia Game
 Meeting on Sep 12
 * Obstacles faced
 # Week 4
-##  Tasks + Information
+##  Tasks & Information
 * Moved sections to join class with rest of the group
 * Preparation for release 1 demo presentation
 * Planning poker meeting, installed and set up unity project (OC) - Sep 18
 * Time spent: 1 hour 15 minutes
 # Week 5
-##  Tasks + Information
+##  Tasks & Information
 * Practice in unity, no meeting, no obstacles
 * Time spent: 1 hour 15 minutes
 # Week 6
-##  Tasks + Information
+##  Tasks & Information
 * More unity practice learning coding to affect GameObjects with scripts
 * Time spent: 1 hour 15 minutes
 # Week 7
-##  Tasks + Information
+##  Tasks & Information
 * Prep for release 2
 * Time spent: 1 hour 15 minutes
 # Week 8
-##  Tasks + Information
+##  Tasks & Information
 * Release 2 Retrospective
 * Time spent: 1 hour 15 minutes
 # Week 9
-##  Tasks + Information
+##  Tasks & Information
 * Work on night section with C# scripts that handle song information
 * Time spent: 1 hour 15 minutes
 # Week 10
-##  Tasks + Information
+##  Tasks & Information
 * Same as last week
 * Time spent: 1 hour 15 minutes
 # Week 11
-##  Tasks + Information
+##  Tasks & Information
 * Group call on 11/11
 * Time spent: 1 hour 15 minutes
