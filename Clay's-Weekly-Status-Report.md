@@ -36,23 +36,30 @@ Meeting on Sep 12
 * More unity practice learning coding to affect GameObjects with scripts
 * Time spent: 1 hour 15 minutes
 * No obstacles
-* No obstacles
 # Week 7
 ##  Tasks & Information
 * Prep for release 2
 * Time spent: 1 hour 15 minutes
+* No obstacles
+
 # Week 8
 ##  Tasks & Information
 * Release 2 Retrospective
 * Time spent: 1 hour 15 minutes
+* No obstacles
+
 # Week 9
 ##  Tasks & Information
 * Work on night section with C# scripts that handle song information
 * Time spent: 1 hour 15 minutes
+* No obstacles
+
 # Week 10
 ##  Tasks & Information
 * Same as last week
 * Time spent: 1 hour 15 minutes
+* No obstacles
+
 # Week 11
 ##  Tasks & Information
 * Group call on 11/11
