@@ -1,15 +1,18 @@
 **((Re-formatted to fit template))**
 Team 5 Member Clay Davis Somnia Game
+
 # Week 1
 ##  Tasks & Information
 * Project pitch done in Dobies's class, created github repository (In Class) - Aug 25 
 * Obstacles faced: Not physically together with team :(
 * Time spent: 1 hour 15 minutes
+
 # Week 2
 ##  Tasks & Information
-* Meeting with group to discuss game engine and review old user stories + modify them (OC) Sep 6 time spent
+* Meeting with group to discuss game engine and review old user stories + modify them (OC) Sep 6
 * Obstacles faced no obstacles
 * Time spent: 1 hour 15 minutes
+
 # Week 3
 ##  Tasks & Information
 * Identification and work on Shallow Trench stories
@@ -20,6 +23,7 @@ Team 5 Member Clay Davis Somnia Game
 * Time spent: 1 hour 15 minutes
 Meeting on Sep 12
 * Obstacles faced: none
+
 # Week 4
 ##  Tasks & Information
 * Moved sections to join class with rest of the group
@@ -27,15 +31,18 @@ Meeting on Sep 12
 * Planning poker meeting, installed and set up unity project (OC) - Sep 18
 * Time spent: 1 hour 15 minutes
 * No obstacles
+
 # Week 5
 ##  Tasks & Information
 * Practice in unity, no meeting, no obstacles
 * Time spent: 1 hour 15 minutes
+
 # Week 6
 ##  Tasks & Information
 * More unity practice learning coding to affect GameObjects with scripts
 * Time spent: 1 hour 15 minutes
 * No obstacles
+
 # Week 7
 ##  Tasks & Information
 * Prep for release 2
