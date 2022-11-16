@@ -21,7 +21,7 @@ Team 5 Member Clay Davis Somnia Game
 * Appropriate tech stack selected - Unity
 * Development environment setup and ready to use 
 * Time spent: 1 hour 15 minutes
-Meeting on Sep 12
+* Group Meeting on Sep 12
 * Obstacles faced: none
 
 # Week 4
