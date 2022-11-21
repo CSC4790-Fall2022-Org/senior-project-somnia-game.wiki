@@ -7,4 +7,3 @@
 # What could be improved?
 * Code ownership - we could communicate our changes better at times
 * Night section
-* 
