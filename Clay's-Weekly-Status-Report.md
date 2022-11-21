@@ -73,7 +73,7 @@ Team 5 Member Clay Davis Somnia Game
 * Quick time events, skip tutorial, player movement finalized
 * Time spent: 1 hour 15 minutes
 
-#Week 12
+# Week 12
 ## Tasks & Information
 * Work on integrating rhythm
 * Release 3 Retrospective
