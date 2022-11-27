@@ -69,7 +69,7 @@ Team 5 Member Clay Davis Somnia Game
 
 # Week 11
 ##  Tasks & Information
-* Group call on 11/11
+* Group meeting call on 11/11
 * Quick time events, skip tutorial, player movement finalized
 * Time spent: 1 hour 15 minutes
 
