@@ -82,6 +82,6 @@ Team 5 Member Clay Davis Somnia Game
 
 # Week 13
 ## Tasks & Information
-* Work on integrating rhythm
+* Refine rhythm scripts(mess around in unity), multiple out of class discussions about what we have left to do
 * Time spent: 3 hours
 * No obstacles
