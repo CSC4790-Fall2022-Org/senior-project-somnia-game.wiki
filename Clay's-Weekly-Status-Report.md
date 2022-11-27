@@ -51,7 +51,7 @@ Team 5 Member Clay Davis Somnia Game
 
 # Week 8
 ##  Tasks & Information
-* Release 2 Retrospective
+* Release 2 Retrospective, convened with team in Cyber Lounge to work
 * Time spent: 1 hour 15 minutes
 * No obstacles
 
