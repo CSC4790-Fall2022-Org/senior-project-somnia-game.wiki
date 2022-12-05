@@ -90,5 +90,5 @@ Team 5 Member Clay Davis Somnia Game
 ## Tasks & Information
 * Glue conductor and playermovement together to get something that forces the player to move on song beat
 * Visual studio familiarity
-* Group meeting time spent: 3 hours
+* Group meeting time spent: 2 hours 30 minutes
 * No obstacles
