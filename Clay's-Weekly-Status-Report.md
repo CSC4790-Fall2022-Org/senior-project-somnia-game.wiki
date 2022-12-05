@@ -89,5 +89,6 @@ Team 5 Member Clay Davis Somnia Game
 #Week 14
 ## Tasks & Information
 * Glue conductor and playermovement together to get something that forces the player to move on song beat
+* Visual studio familiarity
 * Group meeting time spent: 3 hours
 * No obstacles
