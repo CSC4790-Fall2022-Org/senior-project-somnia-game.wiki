@@ -85,3 +85,9 @@ Team 5 Member Clay Davis Somnia Game
 * Refine rhythm scripts(mess around in unity), multiple out of class discussions about what we have left to do
 * Time spent: 3 hours
 * No obstacles
+
+#Week 14
+## Tasks & Information
+* Glue conductor and playermovement together to get something that forces the player to move on song beat
+* Group meeting time spent: 3 hours
+* No obstacles
