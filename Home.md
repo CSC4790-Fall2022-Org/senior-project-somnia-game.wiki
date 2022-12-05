@@ -12,6 +12,7 @@
 - Zane Little Music - [Sunny Day](https://opengameart.org/content/sunny-day-day-6)
 - Pro Sensory - [Plucked](https://opengameart.org/content/chiptune-plucked)
 - shiru8bit - [A Little Journey](https://opengameart.org/content/8-bit-chiptune-a-little-journey)
+- Eggy Toast - [Misunderstood](https://freemusicarchive.org/music/eggy-toast/redaction/misunderstood-1/)
 
 ## Fonts
 - Tepid Monkey Fonts - [Charybdis](https://www.1001fonts.com/charybdis-font.html)
