@@ -86,7 +86,7 @@ Team 5 Member Clay Davis Somnia Game
 * Time spent: 3 hours
 * No obstacles
 
-#Week 14
+# Week 14
 ## Tasks & Information
 * Glue conductor and playermovement together to get something that forces the player to move on song beat
 * Visual studio familiarity
